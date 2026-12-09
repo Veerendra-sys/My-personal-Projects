@@ -1,0 +1,9 @@
+crewai>=1.11.0
+crewai[google-genai]
+yfinance
+ta
+requests
+python-dotenv
+tavily-python
+pandas
+
